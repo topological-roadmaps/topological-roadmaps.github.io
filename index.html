@@ -36,11 +36,11 @@ to construct a graph of traversable space for A* search in ROS 2 Nav2: distribut
 (DBL-GNG), growing neural gas (GNG), probabilistic roadmaps (PRM), and Voronoi roadmaps. A*, the behavior tree, and the
 pedestrian exclusion rule were held fixed. Each roadmap was paired with two local controllers (MPPI and TEB) on a
 simulated campus lobby route, with and without eight scripted pedestrians. All 80 simulation runs reached the goal. In
-the static scene, mean travel times differed by at most 0.2 s across roadmaps for each controller. In the dynamic scene,
+the static scene, mean travel times differed by at most 0.3 s across roadmaps for each controller. In the dynamic scene,
 DBL-GNG and GNG generally followed the northern side of the hall and recorded no threshold-defined contacts across their
 20 trials. Voronoi routes generally turned toward the corridor earlier and recorded contacts in four of five trials with
 each controller. Voronoi also had the lowest median static planning latency (6.2 ms). All four roadmaps completed a
-campus corridor run with MPPI, with one hardware trial per roadmap. These observations identify a route-dependent
+campus corridor run with MPPI, with one hardware trial for each roadmap. These observations identify a route-dependent
 trade-off between planning latency and pedestrian separation under the tested settings. They come from one route with
 non-reactive pedestrians and do not estimate contact rates with real people.</p></div></div>
 
